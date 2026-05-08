@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #e5e5e5;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #3a3a3a; }
+
+/* Smooth transitions for health/context bars */
+.health-bar-fill {
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Subtle grid background for main area */
+main {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255,255,255,0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Glass card base */
+.glass {
+  background: rgba(20, 20, 20, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Neon glow utilities */
+.glow-green  { box-shadow: 0 0 16px rgba(34, 197, 94, 0.2); }
+.glow-yellow { box-shadow: 0 0 16px rgba(234, 179, 8, 0.2); }
+.glow-red    { box-shadow: 0 0 16px rgba(239, 68, 68, 0.2); }
+.glow-violet { box-shadow: 0 0 16px rgba(139, 92, 246, 0.25); }
+
+/* SVG circle animation */
+circle {
+  transition: stroke-dasharray 0.6s ease, stroke 0.4s ease;
+}
